@@ -4,4 +4,4 @@ Disallow: /dashboard.html
 Disallow: /reset-password.html
 Disallow: /verify-email.html
 
-Sitemap: https://outr-mca-department-website.onrender.com/sitemap.xml
+Sitemap: https://web.mcaoutr.workers.dev/sitemap.xml
