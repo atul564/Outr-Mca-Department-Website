@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Student Dashboard | OUTR Portal</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="OUTR Logo">
+      <div>
+        <div class="brand-title">OUTR Student Portal</div>
+        <div class="brand-sub">Department of Computer Science &amp; Applications</div>
+      </div>
+    </a>
+    <div class="top-actions">
+      <a href="index.html" class="btn btn-ghost"><i class="fa-solid fa-house"></i> Home</a>
+      <button type="button" id="logoutBtn" class="btn btn-logout"><i class="fa-solid fa-right-from-bracket"></i>
+        Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="loadingState" class="card" style="text-align:center; padding: 3rem 1rem;">
+      <i class="fa-solid fa-spinner fa-spin" style="font-size: 1.8rem; color: #2563eb; margin-bottom: 0.75rem;"></i>
+      <p style="font-weight: 600; color: #475569;">Verifying your OUTR student session...</p>
+    </div>
+
+    <div id="dashboardContent" class="hidden">
+      <section class="hero-banner">
+        <div>
+          <h1 id="welcomeHeading">Welcome!</h1>
+          <p id="welcomeSub"></p>
+        </div>
+        <div class="status-pill">
+          <i class="fa-solid fa-circle-check"></i> Authenticated Student Session
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card">
+          <h2><i class="fa-solid fa-id-card"></i> Student Profile</h2>
+          <div class="profile-row">
+            <span class="profile-label">Full Name</span>
+            <span class="profile-val" id="profName">-</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">OUTR Registration / App No.</span>
+            <span class="profile-val" id="profRegNo">-</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Email Address</span>
+            <span class="profile-val" id="profEmail">-</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Email Verification</span>
+            <span class="badge-active" style="background:#dcfce7;color:#15803d;"><i
+                class="fa-solid fa-circle-check"></i> Verified</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Academic Program</span>
+            <span class="profile-val" id="profProgram">-</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Account Status</span>
+            <span class="badge-active" id="profStatus">Active</span>
+          </div>
+          <div class="profile-row">
+            <span class="profile-label">Registered On</span>
+            <span class="profile-val" id="profJoined">-</span>
+          </div>
+        </section>
+
+        <aside class="card">
+          <h2><i class="fa-solid fa-compass"></i> Departmental Services</h2>
+          <div class="quick-list">
+            <div class="quick-item">
+              <div class="quick-icon"><i class="fa-solid fa-book-open"></i></div>
+              <div>
+                <h4>Semester Curriculum</h4>
+                <p id="curriculumText">Access syllabus, lab manuals &amp; credit structure.</p>
+              </div>
+            </div>
+            <div class="quick-item">
+              <div class="quick-icon"><i class="fa-solid fa-calendar-check"></i></div>
+              <div>
+                <h4>Attendance &amp; Notices</h4>
+                <p>Departmental circulars, mid-sem schedules, and placement drives.</p>
+              </div>
+            </div>
+            <div class="quick-item">
+              <div class="quick-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <div>
+                <h4>CSA Computing Labs</h4>
+                <p>AI &amp; Deep Learning Lab, Cloud Cluster, and Cyber Defense Hub access active.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/vendor/supabase.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/pages/dashboard.js"></script>
+</body>
+
+</html>

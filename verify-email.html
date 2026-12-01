@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Email Verification | OUTR Portal</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="assets/css/verify-email.css">
+</head>
+<body>
+  <div class="bg-img"></div>
+  <div class="bg-overlay"></div>
+
+  <header class="header">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.png" alt="OUTR Logo">
+      <div>
+        <div class="brand-title">OUTR ERP</div>
+        <div class="brand-sub">Odisha University of Technology and Research</div>
+      </div>
+    </a>
+    <a href="login.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Sign In</a>
+  </header>
+
+  <main class="main">
+    <div class="card" id="verifyCard">
+      <div class="banner banner-loading">
+        <div class="icon-badge icon-loading"><i class="fa-solid fa-spinner fa-spin"></i></div>
+        <h2>Verifying Email...</h2>
+      </div>
+      <div class="body">
+        <p class="desc-text">Please wait while we verify your OUTR student email token securely.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">&copy; 2026 Odisha University of Technology and Research (OUTR). All Rights Reserved.</footer>
+
+  <script src="assets/js/vendor/supabase.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/pages/verify-email.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /reset-password.html
+Disallow: /verify-email.html
+
+Sitemap: https://outr-mca-department-website.onrender.com/sitemap.xml
